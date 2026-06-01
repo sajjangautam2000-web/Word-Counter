@@ -1,0 +1,111 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-family: Cambria;
+    padding: 1rem;
+}
+
+.heading{
+    text-align: center;
+    font-size: 2rem;
+    font-weight: 500;
+}
+
+.container{
+    display: flex;
+    border: 1px solid black;
+    border-radius: 10px;
+    padding: 1.25rem 1.75rem;
+    max-width: 1200px;
+    width: 100%;
+    gap: 1rem;
+    box-shadow: 0px 8px 16px 0px rgba(0, 0, 0, 0.08),
+                0px 4px 4px 0px rgba(0, 0, 0, 0.06),
+                0px 0px 2px 0px rgba(0, 0, 0, 0.10);
+    background-color: #161F1914;
+}
+
+.item-display {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+    align-content: start;
+    width: 100%;
+}
+.item-display > div {
+    background-color: white;
+    border-radius: 8px;
+    padding: 1rem;
+    border: 1px solid #e0e0e0;
+}
+.count{
+    font-size: 1.5rem;
+    font-weight: 500;
+    color: #161f19;
+}
+
+.label{
+    font-size: 1.2rem;
+    font-weight: 400;
+    color: #161f19;
+}
+
+#text-area{
+    border-radius: 10px;
+    border: 2px solid black;
+    padding: 1rem 1.5rem;
+    font-size: 1rem;
+    width: 100%;
+    min-width: 0;
+    height: clamp(250px, 50vh, 500px);
+}
+.textarea {
+    position: relative;
+    flex-shrink: 0;  
+    width: 300px;
+}
+.icon{
+    position: absolute;
+    top: 2%;
+    right: 1%;
+    height: 35px;
+    width: 35px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #313f36;
+}
+.icon:hover{
+    background-color: #161f1914;
+    border: 1px solid transparent;
+    color: #313f36;
+    cursor: pointer;
+}
+
+@media screen and (max-width:1000px){
+    .container{
+        flex-direction: column;
+    }
+}
+
+@media screen and (max-width:600px){
+    .container {
+        flex-direction: column;
+    }
+    #text-area {
+        width: 100%;
+    }
+}
+.limit-reached{
+    border: 2px solid red !important;
+}
